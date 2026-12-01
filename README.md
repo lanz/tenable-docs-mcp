@@ -1,10 +1,14 @@
 # Tenable Docs MCP
 
-[![Listed on CyberAgents Exchange](https://img.shields.io/badge/CyberAgents%20Exchange-Listed-E7FF00?style=flat-square&labelColor=1E2426)](https://exchange.tenable.com/mcp-servers/tenable-docs-mcp/)
-
-
 <p align="center">
   <img src="docs/images/social-preview.png" alt="A terminal window showing tenable-docs-mcp's help: the Tenable Docs MCP wordmark in yellow, the tagline &quot;Cited answers from Tenable's product documentation&quot;, and five commands: search, setting, role, requirements, and compare." width="720">
+</p>
+
+<p align="center">
+  <a href="https://exchange.tenable.com/mcp-servers/tenable-docs-mcp/"><img src="https://img.shields.io/badge/CyberAgents%20Exchange-Listed-E7FF00?style=flat-square&labelColor=1E2426" alt="Listed on CyberAgents Exchange"></a>
+  <a href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.lanz/tenable-docs-mcp"><img src="https://img.shields.io/badge/MCP%20Registry-Listed-E7FF00?style=flat-square&labelColor=1E2426" alt="Listed in the MCP Registry"></a>
+  <a href="https://github.com/lanz/tenable-docs-mcp/releases/latest"><img src="https://img.shields.io/github/v/release/lanz/tenable-docs-mcp?style=flat-square&labelColor=1E2426&color=E7FF00" alt="Latest release"></a>
+  <a href="https://github.com/lanz/tenable-docs-mcp/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/lanz/tenable-docs-mcp/ci.yml?branch=main&style=flat-square&labelColor=1E2426&label=CI" alt="CI"></a>
 </p>
 
 <details>
