@@ -1,8 +1,9 @@
 # Tenable Docs MCP
+<p align="center">
+[![Listed on CyberAgents Exchange](https://img.shields.io/badge/CyberAgents%20Exchange-Listed-E7FF00?style=flat-square&labelColor=1E2426)](https://exchange.tenable.com/mcp-servers/tenable-docs-mcp/)
+</p>
 
 <p align="center">
-  [![Listed on CyberAgents Exchange](https://img.shields.io/badge/CyberAgents%20Exchange-Listed-E7FF00?style=flat-square&labelColor=1E2426)](https://exchange.tenable.com/mcp-servers/tenable-docs-mcp/)
-
   <img src="docs/images/social-preview.png" alt="A terminal window showing tenable-docs-mcp's help: the Tenable Docs MCP wordmark in yellow, the tagline &quot;Cited answers from Tenable's product documentation&quot;, and five commands: search, setting, role, requirements, and compare." width="720">
 </p>
 
